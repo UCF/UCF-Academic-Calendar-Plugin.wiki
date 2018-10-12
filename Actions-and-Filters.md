@@ -19,7 +19,7 @@ Filters are the primary means of creating and editing layouts in this plugin.  F
 In all of the layout hooks below, the `$args` variable represents the cleaned and formatted shortcode attributes passed to the `[ucf-academic-calendar]` shortcode. For more information on these arguments, see the [[shortcode parameters section|Shortcodes#Attributes]].
 
 ## Note About Custom Layouts
-The layout filters are dynamic and based on the layout slug. The filters listed on this page are all for the "Classic" layout, which uses the slug `classic`. Under each filter heading will be the dynamic template of the filter name. You can replace `{{layout}}` with the slug of your custom template when creating the filter.
+The layout filters for this shortcode are dynamic and based on the layout slug. The filters listed on this page are all for the "Classic" layout, which uses the slug `classic`. Under each filter heading is the dynamic naming schema of that filter. If you're creating a custom layout, you can replace `{{layout}}` with the slug of your custom template when creating your filter(s).
 
 ## `ucf_acad_cal_display_classic_before`
 
