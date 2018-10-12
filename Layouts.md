@@ -15,7 +15,7 @@ All of the layouts listed below are available with this plugin out-of-the-box.  
 ### Classic (Default)
 **Layout slug:** `classic`
 
-The classic layout is a minimalist layout displaying
+The classic layout is minimalist and simple; it displays a basic unordered list of event titles, which link out to their corresponding events on the UCF Academic Calendar.
 
 #### Layout hooks
 - [[ucf_acad_cal_display_classic_before|Actions and Filters#ucf_acad_cal_display_classic_before]]
