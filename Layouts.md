@@ -53,7 +53,7 @@ In addition, in order to ensure the layout _name_ is registered for use by a sho
 
 #### Example
 
-To create the custom layout `mylayout` we'll need to register the layout and create a few templates. For this example, we'll uuse an `h3` element in the title and a `dl` to display the academic calendar events.
+To create the custom layout `mylayout` we'll need to register the layout and create a few templates. For this example, we'll use an `h3` element in the title and a `dl` to display the academic calendar events.
 
 **functions.php**
 
@@ -74,7 +74,7 @@ if ( ! function_exists( 'theme_slug_add_mylayout_layout' ) ) {
 }
 
 /**
- * Add before element of mylayout layout.
+ * Add 'before' portion of mylayout layout.
  **/
 if ( ! function_exists( 'theme_slug_mylayout_before' ) ) {
     function theme_slug_mylayout_before( $content, $items, $args ) {
@@ -89,7 +89,7 @@ if ( ! function_exists( 'theme_slug_mylayout_before' ) ) {
 }
 
 /**
- * Add title element of mylayout layout.
+ * Add title portion of mylayout layout.
  **/
 if ( ! function_exists( 'theme_slug_mylayout_title' ) ) {
     function theme_slug_mylayout_title( $content, $items, $args ) {
@@ -106,7 +106,7 @@ if ( ! function_exists( 'theme_slug_mylayout_title' ) ) {
 }
 
 /**
- * Add event list element of mylayout layout.
+ * Add event list portion of mylayout layout.
  **/
 if ( ! function_exists( 'theme_slug_mylayout_items' ) ) {
     function theme_slug_mylayout_items( $content, $items, $args ) {
@@ -133,6 +133,9 @@ if ( ! function_exists( 'theme_slug_mylayout_items' ) ) {
     add_filter( 'ucf_acad_cal_display_mylayout', 'theme_slug_mylayout_items', 10, 3 );
 }
 
+/**
+ * Add 'after' portion of mylayout layout.
+ **/
 if ( ! function_exists( 'theme_slug_mylayout_after' ) ) {
     function theme_slug_mylayout_after( $content, $items, $args ) {
         ob_start();
