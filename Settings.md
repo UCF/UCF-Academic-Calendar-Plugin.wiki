@@ -29,7 +29,7 @@ When displaying layouts that include a "View All" button or link, this is the UR
 ### Default Item Count
 **Default**: 5
 
-The number of items displayed by default when using the [[`[ucf-academic-calendar]` shortcode|Shortcodes]].
+The number of items displayed by default when using the [[\[ucf-academic-calendar\] shortcode|Shortcodes]].
 
 ### Default Offset
 
