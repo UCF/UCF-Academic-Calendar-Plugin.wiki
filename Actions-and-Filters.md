@@ -21,6 +21,8 @@ In all of the layout hooks below, the `$args` variable represents the cleaned an
 ## Note About Custom Layouts
 The layout filters for this shortcode are dynamic and based on the layout slug. The filters listed on this page are all for the "Classic" layout, which uses the slug `classic`. Under each filter heading is the dynamic naming schema of that filter. If you're creating a custom layout, you can replace `{{layout}}` with the slug of your custom template when creating your filter(s).
 
+-----
+
 ## `ucf_acad_cal_display_classic_before`
 
 **Custom Layout**: `ucf_acad_cal_display_{{layout}}_before`
@@ -42,7 +44,7 @@ The `before` hook on a layout can be used to override or adjust the opening elem
 
 - `$args` _array_
 
-    The argument array as [described above](#Shared Arguments).
+    The argument array as [described above](#shared-arguments).
 
 ### Return
 
@@ -86,7 +88,7 @@ The `title` hook on a layout can be used to override or adjust the heading or ti
 
 - `$args` _array_
 
-    The argument array as [described above](#Shared Arguments).
+    The argument array as [described above](#shared-arguments).
 
 ### Return
 
@@ -97,13 +99,13 @@ _string_: An html string should be returned representing the heading of the layo
 ```php
 // Replace the default h2 with an h3
 function ...( $content, $items, $args ) {
-    ob_start();
-		if ( isset( $args['title'] ) ) :
-	?>
-		<h3 class="ucf-academic-calendar-title"><?php echo $args['title']; ?></h3>
-	<?php
-		endif;
-		return ob_get_clean();
+	ob_start();
+	if ( isset( $args['title'] ) ) :
+?>
+	<h3 class="ucf-academic-calendar-title"><?php echo $args['title']; ?></h3>
+<?php
+	endif;
+	return ob_get_clean();
 }
 
 add_filter( 'ucf_acad_cal_display_classic_title', '...', 10, 3 );
@@ -140,7 +142,7 @@ The items hook on a layout (which has no suffix like `before` or `title`) can be
 
 - `$args` _array_
 
-    The argument array as [described above](#Shared Arguments).
+    The argument array as [described above](#shared-arguments).
 
 ### Return
 
@@ -195,7 +197,7 @@ The `after` hook on a layout can be used to override or adjust the closing eleme
 
 - `$args` _array_
 
-    The argument array as [described above](#Shared Arguments).
+    The argument array as [described above](#shared-arguments).
 
 ### Return
 
@@ -220,16 +222,16 @@ add_filter( 'ucf_acad_cal_display_classic_after', '...', 10, 3 );
 
 ## `ucf_acad_cal_get_layouts`
 
-The `get_layouts` hook returns the registered layouts for this plugin and is used by the `get_layouts` function. This can be used by other plugins to provide a GUI list of available layouts. When creating a custom layout, it is recommended you add your layout to the list by hooking into this filer.
+The `get_layouts` hook returns the registered layouts for this plugin and is used by the `get_layouts` function. This can be used by other plugins to provide a GUI list of available layouts. When creating a custom layout, it is recommended you add your layout to the list by hooking into this filter.
 
 ### Parameters
-- `$layouts` _array__
+- `$layouts` _array_
 
     The array of layouts currently registered.
 
 ### Return
 
-_array__: The array of elements to be passed to the next hook or to be returned to the `get_layouts` function.
+_array_: The array of elements to be passed to the next hook or to be returned to the `get_layouts` function.
 
 ### Example usage
 
