@@ -53,7 +53,7 @@ _string_: An html string should be returned representing the opening element(s) 
 ### Example usage
 
 ```php
-// Begin the classic layout with a different class
+// Begin the classic layout with a custom class
 function ...( $content, $items, $args ) {
     ob_start();
     ?>
