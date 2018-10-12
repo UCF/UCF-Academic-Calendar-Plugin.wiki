@@ -117,7 +117,7 @@ add_filter( 'ucf_acad_cal_display_classic_title', '...', 10, 3 );
 
 **Custom Layout**: `ucf_acad_cal_display_{{layout}}`
 
-The items hook on a layout (which has no suffix like `before` or `title`) can be used to override or adjust the academic calendar events themselves. IT's also responsible for creating the container (like a `ul` element) if this was not done in the `_before` hook. By default, the classic layout will output the following:
+The items hook on a layout (which has no suffix like `before` or `title`) can be used to override or adjust the academic calendar events themselves. It's also responsible for creating the container (like a `ul` element) if this was not done in the `_before` hook. By default, the classic layout will output the following:
 
 ```html
 <ul class="ucf-academic-calendar-list">
