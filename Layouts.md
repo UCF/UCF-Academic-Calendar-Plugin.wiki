@@ -18,10 +18,10 @@ All of the layouts listed below are available with this plugin out-of-the-box.  
 The classic layout is a minimalist layout displaying
 
 #### Layout hooks
-- [[`ucf_acad_cal_display_classic_before`|Action and Filters#ucf_acad_cal_display_classic_before]]
-- [[`ucf_acad_cal_display_classic_title`|Action and Filters#ucf_acad_cal_display_classic_title]]
-- [[`ucf_acad_cal_display_classic`|Action and Filters#ucf_acad_cal_display_classic]]
-- [[`ucf_acad_cal_display_classic_after`|Action and Filters#ucf_acad_cal_display_classic_after]]
+- [[ucf_acad_cal_display_classic_before|Action and Filters#ucf_acad_cal_display_classic_before]]
+- [[ucf_acad_cal_display_classic_title|Action and Filters#ucf_acad_cal_display_classic_title]]
+- [[ucf_acad_cal_display_classic|Action and Filters#ucf_acad_cal_display_classic]]
+- [[ucf_acad_cal_display_classic_after|Action and Filters#ucf_acad_cal_display_classic_after]]
 
 #### Examples
 
