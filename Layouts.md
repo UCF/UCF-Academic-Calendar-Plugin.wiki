@@ -49,7 +49,7 @@ You can create a new layout that utilizes any of the [[layout hooks|Actions and 
 
 Before creating a new layout filter, you should pick a slug for your new layout.  Layout slugs may contain **letters, numbers, and underscores only**.  In the examples below, we'll use the layout slug `mylayout`.
 
-In addition, in order to ensure the layout _name_ is registered for use by a shortcode GUI, add the layout the layouts list using the `ucf_acad_cal_get_layouts` filter [[described here|Actions and Filters#ucf_acad_cal_get_layouts]]
+In addition, in order to ensure the layout _name_ is registered for use by a shortcode GUI such as the [WP Shortcode Interface](https://github.com/UCF/WP-Shortcode-Interface), add the layout the layouts list using the `ucf_acad_cal_get_layouts` filter [[described here|Actions and Filters#ucf_acad_cal_get_layouts]].
 
 #### Example
 
