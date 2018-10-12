@@ -36,7 +36,7 @@ _* The default value is determined by the value set in the plugin's option page.
 
   ```html
   [ucf-academic-calendar limit="1" layout="featured"]
-  [ucf-academic-calendar limit="5" offset="1" layout="classic"]
+  [ucf-academic-calendar limit="5" offset="1" layout="modern"]
   ```
 
 - Display events with the default values.
