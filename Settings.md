@@ -1,7 +1,7 @@
 ## Navigation
-- [General ](#General)
-- [Display](#Display)
-- [Feed](#Feed)
+- [General ](#general)
+- [Display](#display)
+- [Feed](#feed)
 
 -----
 
